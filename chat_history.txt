@@ -1,0 +1,4 @@
+2026-06-01 18:24:46.702200 | User: hello | Bot: Hello! How can I help you?
+2026-06-01 18:24:57.738411 | User: what is ai | Bot: Artificial Intelligence is the simulation of human intelligence by machines.
+2026-06-01 18:27:32.242672 | User: hello | Bot: Hello! How can I help you?
+2026-06-01 18:27:37.243957 | User: what is ai | Bot: Artificial Intelligence is the simulation of human intelligence by machines.
